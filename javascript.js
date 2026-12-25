@@ -19,8 +19,7 @@ let computerScore = 0;
 }
 
 
-    let computerInput = getComputerChoice();
-    let humanInput = getHumanChoice();
+    
 
 
     function playRound(humanChoice , computerChoice) {
